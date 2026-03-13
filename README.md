@@ -1,7 +1,9 @@
 UTS Dasar dasar pemrograman 2
 
 NAMA : Nafisya Ayatul Husna 
+
 NIM : 05202425022
+
 KELAS : B (Teknik komputer)
 
 Pada program ini, saya menggunakan bahasa pemrograman Java untuk
